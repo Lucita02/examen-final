@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="shortcut icon" href="img/favicon.png">
+
+</head>
+<body>
+
+<header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark"> 
+            <div class="container-fluid">
+                <div class="d-flex align-items-center">
+                        <img src="img/gatu-logo-azul.webp" alt="" width="180">
+                    </div> 
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                        data-bs-target="#navbarNav" aria-controls="navbarNav" 
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="tienda.html">Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" 
+                               role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Más
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+                                <li><a class="dropdown-item" href="noticias.html">Noticias</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main class="container py-5">
+        <h1 class="text-center mb-5 display-4">NUESTROS PRODUCTOS</h1>
+
+        <ul class="nav nav-tabs justify-content-center" id="productTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active text-dark" id="ropa-tab" data-bs-toggle="tab" 
+                        data-bs-target="#ropa" type="button" role="tab" aria-controls="ropa" 
+                        aria-selected="true">Menús</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link text-dark" id="tecnologia-tab" data-bs-toggle="tab" 
+                        data-bs-target="#tecnologia" type="button" role="tab" 
+                        aria-controls="tecnologia" aria-selected="false">Postres</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link text-dark" id="novedades-tab" data-bs-toggle="tab" 
+                        data-bs-target="#novedades" type="button" role="tab" 
+                        aria-controls="novedades" aria-selected="false">Exclusivo</button>
+            </li>
+        </ul>
+
+        <div class="tab-content pt-4" id="productTabsContent">
+            
+            <div class="tab-pane fade show active" id="ropa" role="tabpanel" aria-labelledby="ropa-tab">
+                <h2 class="h5 mb-4 text-muted">Categoría</h2>
+                
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <span class="badge bg-danger position-absolute top-0 start-0 translate-middle mt-4 ms-4 p-2 zindex-1">Oferta -20%</span>
+                            <img src="img/menu1.jpg" class="card-img-top img-fluid" alt=" ">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Spaghetti al pesto</h5>
+                                <p class="card-text small text-muted">Acompañado de tiras de filete de pollo empanizado.</p>
+                                <div class="d-flex justify-content-center">
+                                    <button type="button" class="btn btn-sm btn-primary me-2" 
+                                            data-bs-toggle="tooltip" data-bs-placement="top" 
+                                            title="Disponible">
+                                        Ver precio <i class="bi bi-tag-fill"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                                            data-bs-toggle="tooltip" data-bs-placement="top" 
+                                            title="Añadir al carrito">
+                                        <i class="bi bi-cart"></i> Envío
+                                    </button>
+                                </div>
+                                <p class="text-dark small mt-2">Disponible</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <span class="badge bg-warning text-dark position-absolute top-0 start-0 translate-middle mt-4 ms-4 p-2 zindex-1">Oferta -10%</span>
+                            <img src="img/menu2.jpg" class="card-img-top img-fluid" alt=" ">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Fajitas</h5>
+                                <p class="card-text small text-muted">Pollo, mayonesa de la casa con apio, guacanole.</p>
+                                <div class="d-flex justify-content-center">
+                                    <button type="button" class="btn btn-sm btn-primary me-2" 
+                                            data-bs-toggle="tooltip" data-bs-placement="top" 
+                                            title="Ver stock">
+                                        Ver precio <i class="bi bi-tag-fill"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                                            data-bs-toggle="tooltip" data-bs-placement="top" 
+                                            title=" ">
+                                        <i class="bi bi-cart"></i> Envío
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <span class="badge bg-info text-dark position-absolute top-0 start-0 translate-middle mt-4 ms-4 p-2 zindex-1">Oferta -15%</span>
+                            <img src="img/menu3.jpg" class="card-img-top img-fluid" alt=" ">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Chicken Fingers</h5>
+                                <p class="card-text small text-muted">Tiras de filete de pollo empanizado con papas fritas.</p>
+                                <div class="d-flex justify-content-center">
+                                    <button type="button" class="btn btn-sm btn-primary me-2" 
+                                            data-bs-toggle="tooltip" data-bs-placement="top" 
+                                            title="Ver precio">
+                                        Ver precio <i class="bi bi-tag-fill"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary"
+                                            data-bs-toggle="tooltip" data-bs-placement="top" 
+                                            title="Entrega en 48h">
+                                        <i class="bi bi-cart"></i> Envío
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="tecnologia" role="tabpanel" aria-labelledby="tecnologia-tab">
+                <h2 class="h5 mb-4 text-muted">Categoría</h2>
+                
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/postre1.webp" class="card-img-top img-fluid p-4" alt=" ">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Carrot Cake</h5>
+                                <p class="card-text small text-muted">El pastel de zanahoria, tarta de zanahoria o torta de zanahoria es un pastel dulce con zanahoria machacada mezclada en la masa.</p>
+                                <button type="button" class="btn btn-sm btn-dark mt-2"
+                                        data-bs-toggle="tooltip" data-bs-placement="top" 
+                                        title="Consulta especificaciones">
+                                    Ver Especificaciones 
+                                </button>
+                            </div>
+                        
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/postre2.webp" class="card-img-top img-fluid p-4" alt=" ">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Crema Volteada</h5>
+                                <p class="card-text small text-muted">Es un postre peruano clásico, una versión del flan de origen español, que destaca por su textura extra suave y sedosa, gracias a la incorporación de leche evaporada y condensada.</p>
+                                <button type="button" class="btn btn-sm btn-dark mt-2"
+                                        data-bs-toggle="tooltip" data-bs-placement="top" 
+                                        title="Consulta especificaciones">
+                                    Ver Especificaciones 
+                                </button>
+                                
+                            </div>
+                        
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="img/postre3.jpg" class="card-img-top img-fluid p-4" alt=" ">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">Muffin de Blueberry</h5>
+                                <p class="card-text small text-muted">Estos muffins de arándanos son mantecosos, suaves y húmedos. Para un sabor delicioso, añade una cobertura fácil de canela y azúcar moreno.</p>
+                                <button type="button" class="btn btn-sm btn-dark mt-2"
+                                        data-bs-toggle="tooltip" data-bs-placement="top" 
+                                        title="Consulta especificaciones">
+                                    Ver Especificaciones
+                                </button>
+                            </div>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="novedades" role="tabpanel" aria-labelledby="novedades-tab">
+                <p class="text-center text-muted py-5">Pronto tendremos nuevas novedades en esta categoría.</p>
+            </div>
+        </div>
+    </main>
+
+
+<footer class="text-center bg-dark">
+        <div class="container"> <br>
+            <p class="mb-0 text-white">Evaluación Integral Isil © 2025-II | Curso de Diseño y Desarrollo Web</p>
+            <div class="social-icons mt-2">
+                <a href="https://www.instagram.com/gatu.pe/" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.youtube.com/@gatucatcafe" class="text-white mx-2"><i class="bi bi-youtube"></i></a>
+                <a href="https://www.tiktok.com/@gatu.catcafe" class="text-white mx-2"><i class="bi bi-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
